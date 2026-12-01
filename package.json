@@ -45,7 +45,7 @@
   "devDependencies": {
     "@eslint/css": "^2.0.0",
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "commit-and-tag-version": "^13.1.2",
     "eslint": "^10.1.0",
     "globals": "^17.4.0",
